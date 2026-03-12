@@ -1,0 +1,32 @@
+{
+  "name": "shogun-plugins",
+  "owner": {
+    "name": "yasunorioi",
+    "email": "yasunorioi@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Claude Code plugins from the multi-agent-shogun ecosystem — agriculture IoT, smart farming, and edge computing tools",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "agri-iot-toolkit",
+      "source": "./plugins/agri-iot-toolkit",
+      "description": "Smart agriculture & IoT development toolkit — 17 skills for sensor drivers, PCB design, Node-RED flows, HA configs, enclosure generation, and more",
+      "version": "1.0.0",
+      "category": "iot-agriculture",
+      "tags": [
+        "agriculture",
+        "iot",
+        "smart-farming",
+        "greenhouse",
+        "raspberry-pi",
+        "pico",
+        "esp32",
+        "mqtt",
+        "node-red",
+        "home-assistant"
+      ]
+    }
+  ]
+}

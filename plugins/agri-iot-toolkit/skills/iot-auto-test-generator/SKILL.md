@@ -1,3 +1,13 @@
+---
+disable-model-invocation: true
+description: >
+  Generates unattended IoT device test environments: scripts, udev rules, cron jobs, and notification configs.
+  Supports USB detection trigger, scheduled execution, LINE/Slack/Discord notifications.
+  Use when: "auto test", "自動テスト", "IoT test environment", "テスト環境生成",
+  "unattended test", "無人テスト", "udev test trigger", "device test automation".
+  Do NOT use for: manual one-off testing or writing application-level unit tests.
+argument-hint: "<device e.g. pico2-w|w5500-evb-pico> [--trigger udev|cron|manual] [--notify line|slack]"
+---
 # IoT自動テスト環境ジェネレーター
 
 > 統合済み: embedded-mqtt-tester, iot-mqtt-connection-tester の内容を含む

@@ -1,3 +1,12 @@
+---
+description: >
+  Generates Node-RED error detection and alert notification flows.
+  Includes LWT offline detection, heartbeat timeout, threshold alerts, notification suppression.
+  Use when: "error alert flow", "異常検知フロー", "Node-RED alert", "Node-REDアラート",
+  "LWT detection", "LWT検知", "heartbeat monitor", "threshold alert", "アラート疲れ防止".
+  Do NOT use for: timer/scheduler flows (use nodered-timer-flow-generator) or Node-RED setup (use nodered-setup-guide).
+argument-hint: "[--house-id h1] [--nodes sensor01,drainage01] [--notify line|slack]"
+---
 # nodered-error-alert-flow-generator
 
 Node-RED異常検知・通知フローを自動生成するスキル。

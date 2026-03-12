@@ -1,3 +1,12 @@
+---
+description: >
+  Generates custom PCB design templates for agricultural IoT nodes using KiCad/JLCPCB.
+  Covers Grove Shield alternatives, relay circuits, I2C bus extension (P82B96), and LCSC part selection.
+  Use when: "PCB design", "基板設計", "board design", "Grove Shield", "JLCPCB",
+  "IoT node PCB", "カスタム基板", "relay circuit design", "I2Cバッファ基板".
+  Do NOT use for: firmware generation, software driver code, or non-PCB hardware topics.
+argument-hint: "<configuration: full|minimal> [--sensors sht40,bmp280] [--actuators relay,solenoid]"
+---
 # Agricultural IoT Board Design Template - Skill Definition
 
 **Skill ID**: `agri-iot-board-design-template`

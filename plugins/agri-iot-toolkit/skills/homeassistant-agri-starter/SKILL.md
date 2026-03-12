@@ -1,3 +1,12 @@
+---
+description: >
+  Generates agricultural Home Assistant configuration templates: MQTT sensors, solenoid valve control,
+  automation rules, and dashboards for greenhouse/house cultivation.
+  Use when: "Home Assistant 農業", "HA agri", "温室制御 HA", "greenhouse HA",
+  "HA設定", "灌水自動化", "irrigation automation HA", "farm dashboard".
+  Do NOT use for: non-agricultural HA setups or HA OS installation/networking.
+argument-hint: "<project_name e.g. my_farm> [--houses 2] [--sensors temp,humidity,co2]"
+---
 # Home Assistant 農業向け初期設定スキル
 
 > 統合済み: ha-integration-designer の内容を含む

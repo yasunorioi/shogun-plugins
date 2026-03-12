@@ -1,3 +1,13 @@
+---
+disable-model-invocation: true
+description: >
+  Runs network + MQTT health checks on W5500-EVB-Pico-PoE and other Ethernet Pico devices.
+  Performs layered verification: ping, MQTT broker connection, message reception.
+  Use when: "health check", "ヘルスチェック", "Pico ping", "MQTT疎通確認",
+  "node alive check", "ノード生存確認", "connection test", "接続チェック".
+  Do NOT use for: serial/REPL-based testing (use pico-mqtt-repl-tester), firmware flashing, or non-Pico devices.
+argument-hint: "<node_ip or hostname> [--broker localhost:1883] [--topic sensor/#]"
+---
 # Pico MQTT Health Checker - Skill Definition
 
 **Skill ID**: `pico-mqtt-health-checker`

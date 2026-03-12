@@ -1,3 +1,12 @@
+---
+description: >
+  Generates Node-RED timer/scheduler flows with sunrise/sunset linking and sequence control.
+  Supports single-shot, periodic, sequence (irrigation→wait→fertilizer), and conditional timers.
+  Use when: "timer flow", "タイマーフロー", "Node-RED timer", "Node-REDタイマー",
+  "irrigation sequence", "灌水シーケンス", "sunrise timer flow", "日出連動フロー".
+  Do NOT use for: timer DB schema (use iot-timer-db-generator) or error flows (use nodered-error-alert-flow-generator).
+argument-hint: "<pattern e.g. sequence|sunrise|periodic> [--actuators solenoid,fan] [--interval 30m]"
+---
 # Node-RED タイマーフロー自動生成スキル
 
 > 統合済み: nodered-timeslot-generator の内容を含む

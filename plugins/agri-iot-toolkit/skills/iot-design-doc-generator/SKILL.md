@@ -1,3 +1,12 @@
+---
+description: >
+  Generates standardized 8-section design documents for IoT sensor/actuator nodes.
+  Covers hardware, firmware, MQTT topics, Home Assistant integration, and deployment.
+  Use when: "design doc", "設計書", "IoT document", "IoTドキュメント",
+  "node specification", "ノード仕様書", "system spec", "プロジェクト文書化".
+  Do NOT use for: generating actual firmware code or PCB designs.
+argument-hint: "<node_name e.g. greenhouse-sensor> [--sections all|hardware,mqtt,ha]"
+---
 # IoT Design Document Generator - Skill Definition
 
 > 統合済み: iot-system-spec-generator の内容を含む

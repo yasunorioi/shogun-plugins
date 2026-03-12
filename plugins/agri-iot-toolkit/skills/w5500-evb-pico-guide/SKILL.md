@@ -1,3 +1,12 @@
+---
+description: >
+  Reference guide for W5500-EVB-Pico / Pico2 PoE Ethernet boards by WIZnet.
+  Covers board overview, PoE specs, pinout, CircuitPython setup, MQTT connection, and troubleshooting.
+  Use when: "W5500", "W5500-EVB-Pico", "PoE Pico", "Ethernet Pico",
+  "WIZnet board", "W5500ガイド", "W5500セットアップ", "W5500 troubleshoot".
+  Do NOT use for: generic Pico W (WiFi) topics or W5500 chip-level SPI driver development.
+argument-hint: "[overview|poe|pinout|setup|mqtt|troubleshoot]"
+---
 # w5500-evb-pico-guide
 
 > 統合済み: w5500-ethernet-connection-test の内容を含む
